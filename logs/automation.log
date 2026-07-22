@@ -1,0 +1,20 @@
+2026-07-21 17:37:27 INFO  BaseTest - ==============================================
+2026-07-21 17:37:27 INFO  BaseTest - Starting Test Execution
+2026-07-21 17:37:29 INFO  BaseTest - Browser launched successfully
+2026-07-21 17:37:29 INFO  BaseTest - Browser window maximized
+2026-07-21 17:37:29 INFO  BaseTest - Cookies deleted
+2026-07-21 17:37:29 INFO  BaseTest - Implicit Wait Applied : 500 seconds
+2026-07-21 17:37:30 INFO  BaseTest - Navigated to URL : https://www.saucedemo.com/
+2026-07-21 17:37:30 INFO  LoginTest - ========== Login Test Started ==========
+2026-07-21 17:37:30 INFO  LoginTest - Performing Login
+2026-07-21 17:37:30 INFO  LoginPage - Login Process Started
+2026-07-21 17:37:30 INFO  LoginPage - Entering Username : standard_user
+2026-07-21 17:37:30 INFO  LoginPage - Entering Password
+2026-07-21 17:37:31 INFO  LoginPage - Clicking Login Button
+2026-07-21 17:37:31 INFO  LoginPage - Login Process Completed
+2026-07-21 17:37:31 INFO  LoginTest - Validating Products Page
+2026-07-21 17:37:31 INFO  LoginTest - Login Test Passed Successfully
+2026-07-21 17:37:31 INFO  LoginTest - ========== Login Test Finished ==========
+2026-07-21 17:37:31 INFO  BaseTest - Browser closed successfully
+2026-07-21 17:37:31 INFO  BaseTest - Test Execution Finished
+2026-07-21 17:37:31 INFO  BaseTest - ==============================================

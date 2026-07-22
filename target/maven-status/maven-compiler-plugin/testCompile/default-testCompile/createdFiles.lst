@@ -1,0 +1,3 @@
+com\autotestiq\base\BaseTest.class
+com\autotestiq\listeners\TestListener.class
+com\autotestiq\tests\LoginTest.class

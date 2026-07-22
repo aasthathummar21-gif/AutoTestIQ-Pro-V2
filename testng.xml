@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Automation Suite">
+
+    <listeners>
+        <listener class-name="com.autotestiq.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Login Tests">
+
+        <classes>
+            <class name="com.autotestiq.tests.LoginTest"/>
+        </classes>
+
+    </test>
+
+</suite>
